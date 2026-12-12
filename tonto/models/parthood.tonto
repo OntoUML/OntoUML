@@ -1,0 +1,21 @@
+/// The four part-whole stereotypes. Covers endurants/Parthood.
+/// A quantity is maximal, so the wine portion has a sub-quantity of water
+/// rather than a portion of wine as a part.
+ontology parthood
+
+kind Engine
+kind Car {
+    @componenthood [1] <>-- [1] Engine
+}
+kind Tree
+collective Forest {
+    @membership [1] <>-- [2..*] Tree
+}
+collective EnglishSpeakingSegment
+collective GroupOfVisitors {
+    @subCollection [1] <>-- [1] EnglishSpeakingSegment
+}
+quantity WaterPortion
+quantity WinePortion {
+    @subQuantity [0..1] <>-- [1] (const) WaterPortion
+}

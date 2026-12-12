@@ -1,0 +1,12 @@
+/// Events in which an endurant begins to exist. Covers events/creation.
+ontology creation
+
+kind Song
+kind Person
+kind Book
+event MusicComposition
+event Birth
+event Writing
+@creation relation Song (const) [1] -- [1] (const) MusicComposition
+@creation relation Person (const) [1] -- [1] (const) Birth
+@creation relation Book (const) [1] -- [1] (const) Writing

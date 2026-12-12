@@ -1,5 +1,0 @@
-# Python dependencies
-# run: pip install -r requirements.txt
-Sphinx>=8.1,<9
-sphinx-rtd-theme>=3.0,<4
-PyYAML>=6.0,<7

@@ -1,0 +1,17 @@
+/// Occurrences making situations obtain. Covers situations/bringingAbout.
+ontology bringing-about
+
+situation HazardousGasConcentration
+situation SettledDebt
+situation Checkmate
+event Explosion
+event GasLeak {
+    @bringingAbout (const) [1] -- [1] (const) HazardousGasConcentration
+}
+event FinalLoanPayment {
+    @bringingAbout (const) [1] -- [1] (const) SettledDebt
+}
+event CheckmatingMove {
+    @bringingAbout (const) [1] -- [1] (const) Checkmate
+}
+@triggering relation HazardousGasConcentration (const) [1] -- [0..*] (addOnly) Explosion

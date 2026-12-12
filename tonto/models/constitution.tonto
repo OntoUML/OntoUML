@@ -1,0 +1,15 @@
+/// Constitution of objects and of events. Covers endurants/constitution.
+ontology constitution
+
+kind Statue
+quantity LumpOfClay
+@constitution relation Statue [1] -- [1..*] LumpOfClay
+
+kind Band
+collective GroupOfMusicians
+@constitution relation Band [1] -- [1..*] GroupOfMusicians
+
+event RaisingOnesHand
+event Voting {
+    @constitution (const) [1] -- [1..*] (const) RaisingOnesHand
+}

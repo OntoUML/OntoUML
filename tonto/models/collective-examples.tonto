@@ -1,0 +1,6 @@
+/// Classes categorized as collective. Covers endurants/collective.
+ontology collective-examples
+
+collective DeckOfCards
+collective BrickPile
+collective VisitorGroup

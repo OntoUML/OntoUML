@@ -1,0 +1,77 @@
+{% extends "!layout.html" %}
+
+{% block footer %}
+{{ super() }}
+<script>
+function hashParts(href) {
+    return String(href || "").split("#").filter(Boolean);
+}
+
+function cssEscape(value) {
+    if (window.CSS && CSS.escape) {
+        return CSS.escape(value);
+    }
+    return String(value).replace(/[^a-zA-Z0-9_-]/g, "\\$&");
+}
+
+function chapterSection(docId) {
+    var marker = document.getElementById(docId);
+    var el = marker && marker.nextElementSibling;
+    while (el && el.tagName !== "SECTION") {
+        el = el.nextElementSibling;
+    }
+    return el;
+}
+
+function uniqueSectionId(el, hint) {
+    var matches = document.querySelectorAll('[id="' + cssEscape(el.id) + '"]');
+    if (matches.length <= 1 || matches[0] === el) {
+        return el.id;
+    }
+    var id = hint;
+    var n = 2;
+    while (document.getElementById(id)) {
+        id = hint + "-" + n;
+        n += 1;
+    }
+    var oldId = el.id;
+    el.id = id;
+    el.querySelectorAll("a.headerlink").forEach(function (link) {
+        if (link.getAttribute("href") === "#" + oldId) {
+            link.setAttribute("href", "#" + id);
+        }
+    });
+    return id;
+}
+
+function fixContentsLinks() {
+    var landing = hashParts(location.hash);
+    var landingTarget = null;
+
+    document.querySelectorAll(".wy-menu a[href*='#']").forEach(function (link) {
+        var parts = hashParts(link.getAttribute("href"));
+        if (parts.length < 2) {
+            return;
+        }
+        var section = chapterSection(parts[0]);
+        var localId = parts[parts.length - 1];
+        var target = section && section.querySelector('[id="' + cssEscape(localId) + '"]');
+        if (!target) {
+            return;
+        }
+        var id = uniqueSectionId(target, parts[0] + "--" + localId);
+        link.setAttribute("href", "#" + id);
+        if (landing.length >= 2 && landing[0] === parts[0] && landing[landing.length - 1] === localId) {
+            landingTarget = target;
+        }
+    });
+
+    if (landingTarget && location.hash !== "#" + landingTarget.id) {
+        history.replaceState(null, "", "#" + landingTarget.id);
+        landingTarget.scrollIntoView();
+    }
+}
+
+fixContentsLinks();
+</script>
+{% endblock %}

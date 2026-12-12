@@ -1,0 +1,19 @@
+/// The change figure as drawn. A phase specializing a role is rejected:
+/// an intrinsic condition cannot narrow a role.
+/// Covers events/change.
+ontology change
+
+kind Person
+kind Organization
+role Employer specializes Organization
+role Employee specializes Person
+phase SeniorEmployee specializes Employee
+relator Employment {
+    @mediation [1] -- [1] (const) Employee
+    @mediation [1] -- [1] (const) Employer
+}
+event Promotion
+event Repainting
+kind Car
+@change relation Employee (const) [1] -- [0..*] (addOnly) Promotion
+@change relation Car (const) [1] -- [0..*] (addOnly) Repainting

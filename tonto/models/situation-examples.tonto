@@ -1,0 +1,15 @@
+/// Situations triggering events. Covers situations/situation.
+ontology situation-examples
+
+situation HazardousGasConcentration
+situation LoanDefault
+situation QuorumMet
+situation Checkmate
+event Explosion
+event ContractTermination
+event CollateralSeizure
+event Voting
+@triggering relation HazardousGasConcentration (const) [1] -- [0..*] (addOnly) Explosion
+@triggering relation LoanDefault (const) [1] -- [0..*] (addOnly) ContractTermination
+@triggering relation LoanDefault (const) [1] -- [0..*] (addOnly) CollateralSeizure
+@triggering relation Checkmate (const) [1] -- [0..*] (addOnly) Voting

@@ -1,0 +1,34 @@
+@startuml
+!include _style.puml
+
+class "Class" as UMLClass <<Metaclass>> #FFFFFF ##99795C
+abstract class OntoUMLClass <<stereotype>> #FFFFFF ##99995C
+abstract class Sortal <<stereotype>> #FFFFFF ##99995C
+abstract class NonSortal <<stereotype>> #FFFFFF ##99995C
+abstract class RigidSortal <<stereotype>> #FFFFFF ##99995C
+abstract class AntiRigidSortal <<stereotype>> #FFFFFF ##99995C
+abstract class AntiRigidNonSortal <<stereotype>> #FFFFFF ##99995C
+class mixin <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class category <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class UltimateSortal <<stereotype>> #FFFFFF ##99995C
+class subkind <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class phase <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class phaseMixin <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class FirstOrderUltimateSortal <<stereotype>> #FFFFFF ##99995C
+class situation <<stereotype>> #FF9933/FFDA48 ##99995C
+
+UMLClass <|-- OntoUMLClass
+OntoUMLClass <|-- Sortal
+OntoUMLClass <|-- NonSortal : "{complete, disjoint}\nontouml-classes"
+Sortal <|-- RigidSortal
+Sortal <|-- AntiRigidSortal : "{complete, disjoint}\nsortals"
+NonSortal <|-- AntiRigidNonSortal
+NonSortal <|-- mixin
+NonSortal <|-- category : "{complete, disjoint}\nnon-sortals"
+RigidSortal <|-- UltimateSortal
+RigidSortal <|-- subkind : "{complete, disjoint}\nrigid-sortals"
+AntiRigidSortal <|-- phase : anti-rigid-sortals
+AntiRigidNonSortal <|-- phaseMixin : anti-rigid-non-sortals
+UltimateSortal <|-- FirstOrderUltimateSortal
+FirstOrderUltimateSortal <|-- situation : ultimate-sortals
+@enduml

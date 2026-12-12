@@ -1,0 +1,6 @@
+/// Classes categorized as quantity. Covers both quantity figures.
+ontology quantity-examples
+
+quantity AmountOfWater
+quantity LumpOfClay
+quantity PileOfSand

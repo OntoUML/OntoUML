@@ -1,0 +1,12 @@
+@startuml
+!include _style.puml
+
+class Association <<Metaclass>> #FFFFFF ##99795C
+abstract class OntoUMLAssociation <<stereotype>> #FFFFFF ##99995C
+abstract class OntoUMLBinaryAssociation <<stereotype>> #FFFFFF ##99995C
+class instantiation <<stereotype>> #A9A9FF/F1F1FF ##99995C
+
+Association <|-- OntoUMLAssociation
+OntoUMLAssociation <|-- OntoUMLBinaryAssociation
+OntoUMLBinaryAssociation <|-- instantiation
+@enduml

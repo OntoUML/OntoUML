@@ -1,0 +1,9 @@
+/// Ultimate sortals specializing other ultimate sortals. The checker rejects each arrow.
+/// Covers ultimateSortalCantSpecializeAnother.
+ontology ultimate-sortal
+
+kind Organization
+kind Person specializes Organization
+quality Status
+relator Agreement
+mode Intention specializes Status, Agreement

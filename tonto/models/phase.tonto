@@ -1,0 +1,17 @@
+/// Phase partitions of a kind and of a relator. Covers both phase figures.
+ontology phases
+
+kind Person
+phase Child specializes Person
+phase Teenager specializes Person
+phase Adult specializes Person
+disjoint complete genset personByAge where Child, Teenager, Adult specializes Person
+
+role ContractingParty specializes Person
+relator Contract {
+    @mediation [1] -- [2] (const) ContractingParty
+}
+phase DraftContract specializes Contract
+phase ActiveContract specializes Contract
+phase ExpiredContract specializes Contract
+disjoint complete genset contractByStatus where DraftContract, ActiveContract, ExpiredContract specializes Contract

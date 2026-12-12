@@ -1,0 +1,13 @@
+/// Historical roles founded by participation. Covers events/historicalRole.
+ontology historical-role
+
+kind Person
+kind Code
+event ActOfComposition
+event TestExecution
+historicalRole Composer specializes Person {
+    @participation (const) [1..*] -- [1..*] (const) ActOfComposition
+}
+historicalRole TestedCode specializes Code {
+    @participation (const) [1..*] -- [1..*] (const) TestExecution
+}

@@ -1,0 +1,16 @@
+/// What a situation is a configuration of. Covers situations/presence.
+ontology presence
+
+quantity FlammableGas
+kind King
+kind Person
+role Borrower specializes Person
+relator Loan {
+    @mediation [1] -- [2] (const) Borrower
+}
+situation HazardousGasConcentration
+situation Checkmate
+situation LoanDefault
+@presence relation HazardousGasConcentration [0..*] -- [1..*] (const) FlammableGas
+@presence relation Checkmate [0..*] -- [1..*] (const) King
+@presence relation LoanDefault [0..*] -- [1..*] (const) Loan

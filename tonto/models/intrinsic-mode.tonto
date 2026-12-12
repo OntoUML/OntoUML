@@ -1,0 +1,15 @@
+/// Intrinsic modes and their bearers. Covers endurants/intrinsicMode.
+ontology intrinsic-mode
+
+kind Person
+kind Glass
+kind Magnet
+intrinsicMode Courage {
+    @characterization [1..*] -- [1] (const) Person
+}
+intrinsicMode Fragility {
+    @characterization [1..*] -- [1] (const) Glass
+}
+intrinsicMode MagneticAttractionDisposition {
+    @characterization [1..*] -- [1] (const) Magnet
+}

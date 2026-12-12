@@ -1,0 +1,32 @@
+@startuml
+!include _style.puml
+
+class Association <<Metaclass>> #FFFFFF ##99795C
+abstract class OntoUMLAssociation <<stereotype>> #FFFFFF ##99995C
+abstract class OntoUMLBinaryAssociation <<stereotype>> #FFFFFF ##99995C
+class creation <<stereotype>> #FFFF00 ##99995C
+class termination <<stereotype>> #FFFF00 ##99995C
+class change <<stereotype>> #FFFF00 ##99995C
+class participation <<stereotype>> #FFFF00 ##99995C
+abstract class Parthood <<stereotype>> #FFFFFF ##99995C
+class manifestation <<stereotype>> #00FFFF ##99995C
+class historicalDependence <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class constitution <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class structural <<stereotype>> #FFFF00 ##99995C
+class temporal <<stereotype>> #FFFF00 ##99995C
+class participational <<stereotype>> #FFFF00 ##99995C
+
+Association <|-- OntoUMLAssociation
+OntoUMLAssociation <|-- OntoUMLBinaryAssociation
+OntoUMLBinaryAssociation <|-- creation
+OntoUMLBinaryAssociation <|-- termination
+OntoUMLBinaryAssociation <|-- change
+OntoUMLBinaryAssociation <|-- participation
+OntoUMLBinaryAssociation <|-- Parthood
+OntoUMLBinaryAssociation <|-- manifestation
+OntoUMLBinaryAssociation <|-- historicalDependence
+OntoUMLBinaryAssociation <|-- constitution
+Parthood <|-- structural
+Parthood <|-- temporal
+Parthood <|-- participational
+@enduml

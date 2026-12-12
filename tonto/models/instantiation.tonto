@@ -1,0 +1,10 @@
+/// Instantiation of higher-order types. Covers Instantiation Stereotype Example.
+ontology instantiation
+
+type TreeSpecies
+kind Tree
+@instantiation relation Tree [0..*] -- [1] (const) TreeSpecies
+
+type HazardousSituationType isPowerType
+situation HazardousSituation
+@instantiation relation HazardousSituation [0..*] -- [1..*] (const) HazardousSituationType

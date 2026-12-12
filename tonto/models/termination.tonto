@@ -1,0 +1,18 @@
+/// Events in which an endurant ceases to exist. Covers events/termination.
+ontology termination
+
+kind PieceOfLegislation
+phase RepealedPieceOfLegislation specializes PieceOfLegislation
+event LegislationRepeal
+@termination relation PieceOfLegislation (const) [1] -- [1] (const) LegislationRepeal
+
+kind Person
+role Spouse specializes Person
+relator Marriage {
+    @mediation [1] -- [2] (const spouses) Spouse
+}
+event Divorce
+@termination relation Marriage (const) [1] -- [1] (const) Divorce
+
+event Death
+@termination relation Person (const) [1] -- [1] (const) Death

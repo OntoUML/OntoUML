@@ -1,4 +1,0 @@
-Examples
---------
-
-*No examples yet...*

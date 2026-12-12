@@ -1,0 +1,73 @@
+@startuml
+!include _style.puml
+
+class "Class" as UMLClass <<Metaclass>> #FFFFFF ##99795C
+abstract class OntoUMLClass <<stereotype>> #FFFFFF ##99995C {
+  +restrictedTo : OntologicalNature [1..*]
+  +order : UnlimitedNatural [1] = 1
+  +isPowertype : Boolean [1] = false
+}
+abstract class Sortal <<stereotype>> #FFFFFF ##99995C
+abstract class NonSortal <<stereotype>> #FFFFFF ##99995C
+abstract class RigidSortal <<stereotype>> #FFFFFF ##99995C
+abstract class AntiRigidSortal <<stereotype>> #FFFFFF ##99995C
+class category <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class AntiRigidNonSortal <<stereotype>> #FFFFFF ##99995C
+class mixin <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class UltimateSortal <<stereotype>> #FFFFFF ##99995C
+class subkind <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class phase <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class role <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class roleMixin <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class phaseMixin <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class FirstOrderUltimateSortal <<stereotype>> #FFFFFF ##99995C
+class kind <<stereotype>> #FF6666/FF9191 ##99995C
+class quantity <<stereotype>> #FF6666/FF9191 ##99995C
+class collective <<stereotype>> #FF6666/FF9191 ##99995C
+class relator <<stereotype>> #00FF00 ##99995C
+class extrinsicMode <<stereotype>> #00FF00 ##99995C
+class intrinsicMode <<stereotype>> #00FFFF ##99995C
+class quality <<stereotype>> #00FFFF ##99995C
+enum OntologicalNature <<enumeration>> #FFFFFF ##99795C {
+  FUNCTIONAL_COMPLEX
+  COLLECTIVE
+  QUANTITY
+  RELATOR
+  INTRINSIC_MODE
+  EXTRINSIC_MODE
+  QUALITY
+  EVENT
+  SITUATION
+  TYPE
+  ABSTRACT
+}
+
+UMLClass <|-- OntoUMLClass
+OntoUMLClass <|-- Sortal
+OntoUMLClass <|-- NonSortal : "{complete, disjoint}\nontouml-classes"
+Sortal <|-- RigidSortal
+Sortal <|-- AntiRigidSortal : "{complete, disjoint}\nsortals"
+NonSortal <|-- category
+NonSortal <|-- AntiRigidNonSortal : "{complete, disjoint}\nnon-sortals"
+NonSortal <|-- mixin
+RigidSortal <|-- UltimateSortal
+RigidSortal <|-- subkind : "{complete, disjoint}\nrigid-sortals"
+AntiRigidSortal <|-- phase
+AntiRigidSortal <|-- role : "{complete, disjoint}\nanti-rigid-sortals"
+AntiRigidNonSortal <|-- roleMixin
+AntiRigidNonSortal <|-- phaseMixin : "{complete, disjoint}\nanti-rigid-non-sortals"
+UltimateSortal <|-- FirstOrderUltimateSortal
+FirstOrderUltimateSortal <|-- kind
+FirstOrderUltimateSortal <|-- quantity
+FirstOrderUltimateSortal <|-- collective
+FirstOrderUltimateSortal <|-- relator
+FirstOrderUltimateSortal <|-- extrinsicMode
+FirstOrderUltimateSortal <|-- intrinsicMode
+FirstOrderUltimateSortal <|-- quality
+kind -[hidden]right- quantity
+quantity -[hidden]right- collective
+collective -[hidden]right- relator
+relator -[hidden]right- extrinsicMode
+extrinsicMode -[hidden]right- intrinsicMode
+intrinsicMode -[hidden]right- quality
+@enduml

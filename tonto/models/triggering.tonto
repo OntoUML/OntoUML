@@ -1,0 +1,12 @@
+/// Situations activating occurrences. Covers situations/triggering.
+ontology triggering
+
+situation HazardousGasConcentration
+situation LoanDefault
+situation Checkmate
+event Explosion
+event CollateralSeizure
+event MatchEnding
+@triggering relation HazardousGasConcentration (const) [1] -- [0..*] (addOnly) Explosion
+@triggering relation LoanDefault (const) [1] -- [0..*] (addOnly) CollateralSeizure
+@triggering relation Checkmate (const) [1] -- [0..*] (addOnly) MatchEnding

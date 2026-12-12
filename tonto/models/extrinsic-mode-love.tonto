@@ -1,0 +1,8 @@
+/// Love inheres in a person and depends on a person. Covers class__Endurants__extrinsicMode.
+ontology extrinsic-mode-love
+
+kind Person
+extrinsicMode Love {
+    @characterization [0..*] -- [1] (const) Person
+    @externalDependence [0..*] -- [1] (const) Person
+}

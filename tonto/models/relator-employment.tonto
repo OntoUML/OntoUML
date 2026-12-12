@@ -1,0 +1,11 @@
+/// Employment mediating employer and employee. Covers class__Endurants__relator.
+ontology relator-employment
+
+kind Person
+kind Organization
+role Employee specializes Person
+role Employer specializes Organization
+relator Employment {
+    @mediation [1..*] -- [1] (const) Employer
+    @mediation [1..*] -- [1] (const) Employee
+}

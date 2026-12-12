@@ -1,0 +1,12 @@
+/// When an individual began. Covers events/begin.
+ontology begin
+
+event SoccerMatch {
+    @begin kickOff: const datetime
+}
+kind Person {
+    @begin dateOfBirth: const date
+}
+event Payment {
+    @begin @end instant: const datetime
+}

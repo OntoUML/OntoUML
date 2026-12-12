@@ -1,0 +1,22 @@
+/// Roles of a person and of a contract. Covers endurants/role.
+ontology role-examples
+
+kind Person
+kind Organization
+role Employee specializes Person
+role Employer specializes Organization
+relator Employment {
+    @mediation [1] -- [1..*] (const) Employee
+    @mediation [1] -- [1] (const) Employer
+}
+role ContractingParty specializes Person
+relator Contract {
+    @mediation [1] -- [2] (const) ContractingParty
+}
+role VisaSupportingContract specializes Contract
+kind Applicant
+role VisaApplicant specializes Applicant
+relator VisaApplication {
+    @mediation [1] -- [1..*] (const) VisaSupportingContract
+    @mediation [1] -- [1] (const) VisaApplicant
+}

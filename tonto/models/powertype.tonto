@@ -1,0 +1,23 @@
+/// A categorization of tree species, revisited. Covers Generalization Set Powertype Example.
+ontology powertype
+
+datatype GeographicLocation
+type TreeSpecies {
+    generalLocation: GeographicLocation [*]
+}
+kind Tree {
+    actualLocation: GeographicLocation
+}
+quality LeafPattern {
+    @characterization [1] -- [1] (const) TreeSpecies
+}
+subkind SugarMaple specializes Tree
+subkind Apricot specializes Tree
+subkind AmericanElm specializes Tree
+subkind Saguaro specializes Tree
+disjoint genset treeSpecies {
+    general Tree
+    categorizer TreeSpecies
+    specifics SugarMaple, Apricot, AmericanElm, Saguaro
+}
+@instantiation relation Tree [0..*] -- [1] (const) TreeSpecies

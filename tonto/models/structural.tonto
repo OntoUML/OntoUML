@@ -1,0 +1,14 @@
+/// Structural parts of events. Covers events/structural.
+ontology structural
+
+event SoccerMatch {
+    @structural (const) [1] <>-- [0..*] (const) Goal
+}
+event Goal
+event SoccerChampionship {
+    @structural (const) [1] <>-- [1..*] (const) SoccerMatch
+}
+event TestExecution
+event TestingProcess {
+    @structural (const) [1] <>-- [1..*] (const) TestExecution
+}

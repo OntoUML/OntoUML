@@ -1,0 +1,15 @@
+/// Characterization of a person and of an agent. Covers endurants/characterization.
+ontology characterization
+
+category Agent of functional-complexes
+kind Person specializes Agent
+quality Weight {
+    @characterization [1] -- [1] (const) Person
+}
+intrinsicMode Headache {
+    @characterization [0..*] -- [1] (const) Person
+}
+extrinsicMode Commitment {
+    @characterization [0..*] -- [1] (const) Agent
+    @externalDependence [0..*] -- [1..*] (const) Agent
+}

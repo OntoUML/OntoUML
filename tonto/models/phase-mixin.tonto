@@ -1,0 +1,12 @@
+/// Phase mixins across animals and devices. Covers endurants/phaseMixin.
+ontology phase-mixin
+
+category Animal of functional-complexes
+phaseMixin LivingAnimal of functional-complexes specializes Animal
+phaseMixin DeceasedAnimal of functional-complexes specializes Animal
+disjoint complete genset animalByLifeStatus where LivingAnimal, DeceasedAnimal specializes Animal
+
+category Device of functional-complexes
+phaseMixin FunctionalDevice of functional-complexes specializes Device
+phaseMixin BrokenDevice of functional-complexes specializes Device
+disjoint complete genset deviceByOperationalStatus where FunctionalDevice, BrokenDevice specializes Device

@@ -1,0 +1,7 @@
+/// Courage inhering in a person. Covers class__Endurants__intrinsicMode.
+ontology intrinsic-mode-courage
+
+kind Person
+intrinsicMode Courage {
+    @characterization [0..1] -- [1] (const) Person
+}

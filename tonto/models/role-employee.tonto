@@ -1,0 +1,11 @@
+/// Employee founded by employment. Covers class__Endurants__role.
+ontology role-employee
+
+kind Person
+kind Organization
+role Employee specializes Person
+role Employer specializes Organization
+relator Employment {
+    @mediation [1..*] -- [1] (const) Employee
+    @mediation [1] -- [1] (const) Employer
+}

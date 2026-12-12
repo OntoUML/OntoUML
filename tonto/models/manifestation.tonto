@@ -1,0 +1,21 @@
+/// Dispositions manifested in events. Covers events/manifestation.
+ontology manifestation
+
+kind Conductor
+kind Glass
+kind Performer
+event CurrentFlow
+event Breaking
+event Performance
+intrinsicMode ElectricalConductivity {
+    @characterization [0..*] -- [1] (const) Conductor
+    @manifestation (const) [1..*] -- [0..*] (addOnly) CurrentFlow
+}
+intrinsicMode Fragility {
+    @characterization [0..*] -- [1] (const) Glass
+    @manifestation (const) [1..*] -- [0..*] (addOnly) Breaking
+}
+intrinsicMode Skill {
+    @characterization [0..*] -- [1] (const) Performer
+    @manifestation (const) [1..*] -- [0..*] (addOnly) Performance
+}

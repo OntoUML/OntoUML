@@ -1,0 +1,12 @@
+/// When an individual ceased. Covers events/end.
+ontology end
+
+event SoccerMatch {
+    @end finalWhistle: const datetime
+}
+kind Person {
+    @end dateOfDeath: const date [0..1]
+}
+event Payment {
+    @begin @end instant: const datetime
+}

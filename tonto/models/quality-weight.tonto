@@ -1,0 +1,7 @@
+/// A quality inhering in a physical object. Covers class__Endurants__quality.
+ontology quality-weight
+
+category PhysicalObject of functional-complexes
+quality Weight {
+    @characterization [1] -- [1] (const) PhysicalObject
+}

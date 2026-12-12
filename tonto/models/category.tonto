@@ -1,0 +1,15 @@
+/// Categories over kinds and over relators. Covers both category figures.
+ontology categories
+
+category PhysicalObject of functional-complexes
+kind Person specializes PhysicalObject
+kind Car specializes PhysicalObject
+kind Building specializes PhysicalObject
+
+role Party specializes Person
+category LegalRelationship of relators {
+    @mediation [1] -- [2] (const) Party
+}
+relator Marriage specializes LegalRelationship
+relator Employment specializes LegalRelationship
+relator Contract specializes LegalRelationship

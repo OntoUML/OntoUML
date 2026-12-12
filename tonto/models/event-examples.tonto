@@ -1,0 +1,8 @@
+/// Classes categorized as event. Covers events/event.
+ontology event-examples
+
+event SoccerMatch
+event ActOfComposition
+event PresidentialElection
+event Birth
+event Death

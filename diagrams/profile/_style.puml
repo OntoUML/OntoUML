@@ -1,0 +1,25 @@
+skinparam shadowing false
+skinparam roundcorner 0
+skinparam backgroundColor #FFFFFF
+skinparam dpi 110
+skinparam nodesep 18
+skinparam ranksep 30
+skinparam groupInheritance 2
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Arial
+skinparam classFontName Arial
+skinparam classFontSize 13
+skinparam classFontStyle bold
+skinparam classAttributeFontName Arial
+skinparam classAttributeFontSize 11
+skinparam classStereotypeFontName Arial
+skinparam classStereotypeFontSize 11
+skinparam classStereotypeFontStyle italic
+skinparam classStereotypeFontColor #555555
+skinparam classBorderColor #99995C
+skinparam classBackgroundColor #FFFFFF
+skinparam ArrowColor #444444
+skinparam ArrowThickness 1
+skinparam Padding 7
+hide circle
+hide empty members

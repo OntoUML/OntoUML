@@ -1,0 +1,14 @@
+/// A role mixin founded by an insurance contract. Covers endurants/roleMixin.
+ontology role-mixin
+
+kind Car
+kind House
+kind Organization
+roleMixin InsuredItem of functional-complexes
+role InsuredCar specializes Car, InsuredItem
+role InsuredHouse specializes House, InsuredItem
+role Insurer specializes Organization
+relator InsuranceContract {
+    @mediation [1] -- [1..*] (const) InsuredItem
+    @mediation [1] -- [1] (const) Insurer
+}

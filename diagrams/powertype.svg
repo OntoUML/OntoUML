@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 937 328" width="937" height="328">
+<style>
+/* Everything that is text, before anything specialises it. The label layer sits
+   above the boxes and outside every other group, so a rule that reached labels
+   through their edge stopped reaching them the day they were lifted out of it --
+   and an SVG with no font-family on a text element falls back to a 16px serif.
+   Stated once at the top, no layer can lose it again. */
+text {
+    font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+    font-stretch: normal;
+    font-size: 11px;
+    fill: #1f1c17;
+    font-variant-numeric: tabular-nums;
+}
+
+.tv-node rect { stroke: #4a453c; stroke-width: 1; }
+.tv-node text { fill: #1f1c17; }
+.tv-name { font-weight: 600; font-size: 13px; letter-spacing: 0.005em; }
+.tv-legend text { font-size: 13px; fill: #1f1c17; }
+.tv-stereotype { font-size: 11px; fill-opacity: 0.72; letter-spacing: 0.01em; }
+.tv-attribute { font-size: 12px; }
+.tv-edge path { fill: none; stroke: #4a453c; stroke-width: 1.2; }
+.tv-end { fill: #6e6658; }
+/* No letter-spacing on a label drawn with a halo: WebKit places letter-spaced
+   SVG text glyph by glyph and then draws no halo, so in Safari, and in an
+   exported SVG opened in Preview, the line ran through the label and its
+   letters came out uneven. Chromium and Firefox never showed it. */
+.tv-edge-stereotype { font-size: 9.5px; fill-opacity: 0.78; }
+.tv-marker { fill: #ffffff; stroke: #4a453c; stroke-width: 1.2; }
+.tv-arrow { fill: none; stroke: #4a453c; stroke-width: 1.2; }
+.tv-reading { fill: #1f1c17; stroke: none; }
+.tv-lock { fill: none; stroke: #6e6658; stroke-width: 1.1; stroke-linecap: round; }
+.tv-lock rect { fill: #f7f6f2; }
+.tv-group rect { fill: none; stroke: #6e6658; stroke-dasharray: 4 3; }
+.tv-group text { font-size: 11px; fill: #6e6658; }
+.tv-ontology rect { fill: none; stroke: #4a453c; stroke-width: 1.2; stroke-dasharray: none; }
+.tv-ontology text { font-weight: 600; font-size: 13px; fill: #1f1c17; }
+.tv-location { font-size: 12px; fill-opacity: 0.72; }
+.tv-selected rect { stroke: #1f5c5c; stroke-width: 2.5; }
+/* The second selector is for a leg of a shared tree, which carries its own id
+   and so is chosen as itself rather than through a group around it. */
+.tv-selected path, path.tv-selected { stroke: #1f5c5c; stroke-width: 2.2; }
+.tv-unresolved rect { stroke-dasharray: 5 3; }
+.tv-external rect { stroke-dasharray: 2 2; }
+</style>
+<rect x="-4" y="-4" width="937" height="328" fill="#f7f6f2"/>
+<g class="tv-edge" data-edge="rel:powertype::Tree-&gt;powertype::TreeSpecies:instantiation:"><path d="M 506 108 L 595 108 L 595 275 L 684 275"/></g><g class="tv-edge" data-edge="rel:powertype::LeafPattern-&gt;powertype::TreeSpecies:characterization:"><path d="M 839 141 L 839 241"/></g><g class="tv-edge tv-tree" data-genset="set:powertype::treeSpecies"><polygon class="tv-marker" points="381,141 372,155 390,155"/><path d="M 381 155 L 381 198"/><path d="M 66 198 L 570 198"/><path data-edge="gen:powertype::SugarMaple-&gt;powertype::Tree" d="M 570 198 L 570 241"/><path data-edge="gen:powertype::Apricot-&gt;powertype::Tree" d="M 66 198 L 66 241"/><path data-edge="gen:powertype::AmericanElm-&gt;powertype::Tree" d="M 234 198 L 234 241"/><path data-edge="gen:powertype::Saguaro-&gt;powertype::Tree" d="M 402 198 L 402 241"/><text data-for="set:powertype::treeSpecies" x="318" y="192" fill="#6e6658" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">treeSpecies {disjoint}</text></g><g class="tv-node" data-node="powertype::GeographicLocation"><rect x="12" y="12" width="142" height="42" rx="3" fill="#FFFFFF"/><text class="tv-stereotype" x="83" y="27" text-anchor="middle">«datatype»</text><text class="tv-name" x="83" y="44" text-anchor="middle">GeographicLocation</text></g><g class="tv-node" data-node="powertype::TreeSpecies"><rect x="684" y="241" width="233" height="67" rx="3" fill="#D3D3FC"/><text class="tv-stereotype" x="800.5" y="256" text-anchor="middle">«type»</text><text class="tv-name" x="800.5" y="273" text-anchor="middle">TreeSpecies</text><line x1="684" y1="283" x2="917" y2="283" stroke="#4a453c" stroke-width="1"/><text class="tv-attribute" x="692" y="299">generalLocation: GeographicLocation [*]</text></g><g class="tv-node" data-node="powertype::Tree"><rect x="298" y="74" width="208" height="67" rx="3" fill="#FF99A3"/><text class="tv-stereotype" x="402" y="89" text-anchor="middle">«kind»</text><text class="tv-name" x="402" y="106" text-anchor="middle">Tree</text><line x1="298" y1="116" x2="506" y2="116" stroke="#4a453c" stroke-width="1"/><text class="tv-attribute" x="306" y="132">actualLocation: GeographicLocation</text></g><g class="tv-node" data-node="powertype::LeafPattern"><rect x="785" y="99" width="108" height="42" rx="3" fill="#70D7FF"/><text class="tv-stereotype" x="839" y="114" text-anchor="middle">«quality»</text><text class="tv-name" x="839" y="131" text-anchor="middle">LeafPattern</text></g><g class="tv-node" data-node="powertype::SugarMaple"><rect x="516" y="241" width="108" height="42" rx="3" fill="#FFDADD"/><text class="tv-stereotype" x="570" y="256" text-anchor="middle">«subkind»</text><text class="tv-name" x="570" y="273" text-anchor="middle">SugarMaple</text></g><g class="tv-node" data-node="powertype::Apricot"><rect x="12" y="241" width="108" height="42" rx="3" fill="#FFDADD"/><text class="tv-stereotype" x="66" y="256" text-anchor="middle">«subkind»</text><text class="tv-name" x="66" y="273" text-anchor="middle">Apricot</text></g><g class="tv-node" data-node="powertype::AmericanElm"><rect x="180" y="241" width="108" height="42" rx="3" fill="#FFDADD"/><text class="tv-stereotype" x="234" y="256" text-anchor="middle">«subkind»</text><text class="tv-name" x="234" y="273" text-anchor="middle">AmericanElm</text></g><g class="tv-node" data-node="powertype::Saguaro"><rect x="348" y="241" width="108" height="42" rx="3" fill="#FFDADD"/><text class="tv-stereotype" x="402" y="256" text-anchor="middle">«subkind»</text><text class="tv-name" x="402" y="273" text-anchor="middle">Saguaro</text></g><g class="tv-labels"><text class="tv-edge-stereotype" data-for="rel:powertype::LeafPattern-&gt;powertype::TreeSpecies:characterization:" x="834.5" y="199" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">«characterization»</text><polygon class="tv-reading" points="881.7,199.5 878.3,192.5 885.1,192.5"/><g class="tv-lock" data-for="rel:powertype::LeafPattern-&gt;powertype::TreeSpecies:characterization:" transform="translate(815, 150)" aria-label="not const"><title>this end may change (not const)</title><path d="M 1.4 4.6 V 2.9 a 2.5 2.5 0 0 1 5 0"/><rect x="2.8" y="4.6" width="6.8" height="5.4" rx="1.3" stroke="#6e6658"/></g><text class="tv-edge-stereotype" data-for="rel:powertype::Tree-&gt;powertype::TreeSpecies:instantiation:" x="590.5" y="199.5" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">«instantiation»</text><polygon class="tv-reading" points="630.1,200 626.7,193 633.5,193"/><text class="tv-end" data-for="rel:powertype::Tree-&gt;powertype::TreeSpecies:instantiation:" x="519" y="94.5" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">*</text><g class="tv-lock" data-for="rel:powertype::Tree-&gt;powertype::TreeSpecies:instantiation:" transform="translate(511.5, 113.5)" aria-label="not const"><title>this end may change (not const)</title><path d="M 1.4 4.6 V 2.9 a 2.5 2.5 0 0 1 5 0"/><rect x="2.8" y="4.6" width="6.8" height="5.4" rx="1.3" stroke="#6e6658"/></g></g></svg>

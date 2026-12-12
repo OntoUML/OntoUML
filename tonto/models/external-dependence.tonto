@@ -1,0 +1,8 @@
+/// Love directed at a person. Covers endurants/externalDependence.
+ontology external-dependence
+
+kind Person
+extrinsicMode Love {
+    @characterization [0..*] -- inheresIn -- [1] (const) Person
+    @externalDependence [0..*] -- isDirectedTo -- [1] (const) Person
+}

@@ -1,7 +1,12 @@
 # Python and Sphinx
+.venv/
 env/
+venv/
 _build/
 __pycache__/
+*.py[cod]
 .cache/
 
-
+# OS
+.DS_Store
+Thumbs.db

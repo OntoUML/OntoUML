@@ -1,0 +1,15 @@
+/// Members of collectives. Covers endurants/membership.
+ontology membership
+
+kind Tree
+kind Card
+kind Lion
+collective Forest {
+    @membership [1] <>-- [2..*] Tree
+}
+collective DeckOfCards {
+    @membership [1] <>-- [2..*] Card
+}
+collective Pack {
+    @membership [1] <>-- [2..*] Lion
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "hidden": [
+      "role-examples::Organization",
+      "role-examples::Employer",
+      "role-examples::ContractingParty",
+      "role-examples::Applicant",
+      "role-examples::VisaApplicant"
+    ],
+    "showExternalReferences": false,
+    "showDatatypes": true,
+    "showGensets": true
+  },
+  "display": {
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showColors": true,
+    "showLegend": false,
+    "showExactlyOne": true,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN"
+  },
+  "nodes": {},
+  "edges": {}
+}

@@ -1,0 +1,11 @@
+/// Classes categorized as quality. Covers endurants/quality.
+/// The bearer is required by the language and hidden in the published diagram.
+ontology quality-examples
+
+kind PhysicalObject
+quality Color {
+    @characterization [0..*] -- [1] (const) PhysicalObject
+}
+quality Temperature {
+    @characterization [0..*] -- [1] (const) PhysicalObject
+}

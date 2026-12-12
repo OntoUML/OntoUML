@@ -1,0 +1,8 @@
+/// Rigid sortals specializing anti-rigid types. The checker rejects both arrows.
+/// Covers rigidSortalCantSpecializeAntiRigid.
+ontology rigid-sortal
+
+role Student
+kind Person specializes Student
+phase LegalMarriage
+relator Marriage specializes LegalMarriage

@@ -1,0 +1,7 @@
+/// A deck is a collective of cards. Covers class__Endurants__collective.
+ontology collective-deck
+
+kind Card
+collective DeckOfCards {
+    @membership [0..*] <>-- [2..*] Card
+}

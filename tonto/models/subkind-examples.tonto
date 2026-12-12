@@ -1,0 +1,19 @@
+/// Rigid specializations of several ultimate sortals. Covers class__Endurants__subkind.
+ontology subkind-examples
+
+kind Organization
+subkind NonprofitOrganization specializes Organization
+collective Choir
+subkind ChamberChoir specializes Choir
+quantity Wine
+subkind TeroldegoWine specializes Wine
+kind Person
+role Party specializes Person
+relator Contract {
+    @mediation [1] -- [2] (const) Party
+}
+subkind InsuranceContract specializes Contract
+intrinsicMode Ability {
+    @characterization [0..*] -- [1] (const) Person
+}
+subkind CognitiveAbility specializes Ability

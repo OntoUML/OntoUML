@@ -1,0 +1,7 @@
+/// A mixin essential to a band and accidental to a person. Covers both mixin figures.
+ontology mixins
+
+mixin MusicalArtist of objects
+collective Band specializes MusicalArtist
+kind Person
+role Musician specializes Person, MusicalArtist

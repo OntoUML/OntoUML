@@ -1,0 +1,11 @@
+/// A subkind of a kind and of a relator. Covers endurants/subkind.
+ontology subkind-pair
+
+kind Organization
+subkind NonprofitOrganization specializes Organization
+kind Person
+role Party specializes Person
+relator Contract {
+    @mediation [1] -- [2] (const) Party
+}
+subkind InsuranceContract specializes Contract

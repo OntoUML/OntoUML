@@ -1,0 +1,8 @@
+/// Purchases accumulate and are not removed. Covers endurants/addOnly.
+ontology add-only
+
+kind Person
+event Purchase
+historicalRole Customer specializes Person {
+    @participation (const) [1] -- purchases -- [1..*] (addOnly) Purchase
+}

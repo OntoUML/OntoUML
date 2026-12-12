@@ -1,0 +1,16 @@
+/// Historical dependence of endurants and of events. Covers events/historicalDependence.
+ontology historical-dependence
+
+kind Place
+kind Person
+kind Artifact
+@historicalDependence relation Person (addOnly) [0..*] -- bornIn -- [1] (const) Place
+@historicalDependence relation Person (addOnly) [0..*] -- descendsFrom -- [0..*] (const) Person
+@historicalDependence relation Artifact (addOnly) [0..*] -- createdBy -- [1..*] (const) Person
+
+event Kick
+event Goal
+event Conception
+event Birth
+@historicalDependence relation Goal (const) [0..1] -- causedBy -- [1] (const) Kick
+@historicalDependence relation Birth (const) [1] -- causedBy -- [1] (const) Conception

@@ -1,0 +1,8 @@
+/// Taller-than, derived from height. Covers endurants/comparative.
+ontology comparative
+
+kind Building
+quality Height {
+    @characterization [1] -- [1] (const) Building
+}
+@comparative relation Building [0..*] -- tallerThan -- [0..*] Building derivedFrom Height

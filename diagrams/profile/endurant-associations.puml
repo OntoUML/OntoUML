@@ -1,0 +1,34 @@
+@startuml
+!include _style.puml
+
+class Association <<Metaclass>> #FFFFFF ##99795C
+abstract class OntoUMLAssociation <<stereotype>> #FFFFFF ##99995C
+abstract class OntoUMLBinaryAssociation <<stereotype>> #FFFFFF ##99995C
+class comparative <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class material <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class ExistentialDependence <<stereotype>> #FFFFFF ##99995C
+class constitution <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+abstract class Parthood <<stereotype>> #FFFFFF ##99995C
+class externalDependence <<stereotype>> #00FFFF ##99995C
+class characterization <<stereotype>> #00FFFF ##99995C
+class mediation <<stereotype>> #00FF00 ##99995C
+class membership <<stereotype>> #FF6666/FF9191 ##99995C
+class componenthood <<stereotype>> #FF6666/FF9191 ##99995C
+class subQuantity <<stereotype>> #FF6666/FF9191 ##99995C
+class subCollection <<stereotype>> #FF6666/FF9191 ##99995C
+
+Association <|-- OntoUMLAssociation
+OntoUMLAssociation <|-- OntoUMLBinaryAssociation
+OntoUMLAssociation <|-- comparative
+OntoUMLAssociation <|-- material
+OntoUMLBinaryAssociation <|-- ExistentialDependence
+OntoUMLBinaryAssociation <|-- constitution
+OntoUMLBinaryAssociation <|-- Parthood
+ExistentialDependence <|-- externalDependence
+ExistentialDependence <|-- characterization
+ExistentialDependence <|-- mediation
+Parthood <|-- membership
+Parthood <|-- componenthood
+Parthood <|-- subQuantity
+Parthood <|-- subCollection
+@enduml

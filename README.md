@@ -1,25 +1,24 @@
-# OntoUML
+# OntoUML specification
 
 [![Documentation Status](https://readthedocs.org/projects/ontouml/badge/?version=latest)](https://ontouml.readthedocs.io/en/latest/?badge=latest)
-[![LICENSE](https://img.shields.io/github/license/OntoUML/OntoUML.svg)](LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/OntoUML/OntoUML.svg)](https://github.com/OntoUML/OntoUML/issues)
 
-Evolvable OntoUML specification
+Single-page specification of OntoUML, a UML profile for ontology-driven conceptual modeling.
 
-## Usage
+The published site is [ontouml.readthedocs.io](https://ontouml.readthedocs.io).
 
-* Visit [ontouml.readthedocs.io](https://ontouml.readthedocs.io)
-* Or build the documentation locally (Python 3.5+ needed):
+## Build
 
+Python 3.11 or newer. From this directory:
+
+```sh
+uv sync
+uv run sphinx-build -b singlehtml . _build/singlehtml
 ```
-pip install -r requirements.txt
-make html
-```
 
-## Contributing
+Open `_build/singlehtml/index.html`.
 
-You are free to contribute in a standard way for GitHub - via discussions in [issues](https://guides.github.com/features/issues/) and by proposing changes in [pull requests](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/). For more, read provided [contributing guidelines](contributing.rst).
+## Repository layout
 
-## Acknowledgements
-
-Making OntoUML documentation evolvable via Sphinx and custom extensions was supported by FIT CTU in Prague.
+- `*.rst` is the specification text.
+- `diagrams/` holds the figures.
+- `tonto/models/` holds the Tonto models for those figures, with view files in `tonto/views/`.

@@ -1,0 +1,15 @@
+/// Inherence, external dependence, and mediation. Covers endurants/ExistentialDependence.
+ontology existential-dependence
+
+kind Person
+role Spouse specializes Person
+relator Marriage {
+    @mediation [1] -- [2] (const spouses) Spouse
+}
+intrinsicMode Headache {
+    @characterization [0..*] -- [1] (const) Person
+}
+extrinsicMode Trust {
+    @characterization [0..*] -- [1] (const) Person
+    @externalDependence [0..*] -- [1] (const) Person
+}

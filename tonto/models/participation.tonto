@@ -1,0 +1,17 @@
+/// Participation in events. Covers events/participation.
+ontology participation
+
+kind Person
+event Assassination
+event ActOfComposition
+event SoccerMatch
+@participation relation Person (const) [1..*] -- [0..*] (addOnly) Assassination
+historicalRole Composer specializes Person {
+    @participation (const) [1..*] -- [1..*] (const) ActOfComposition
+}
+historicalRole SoccerPlayer specializes Person {
+    @participation (const) [1..*] -- [1..*] (const) SoccerMatch
+}
+historicalRole Referee specializes Person {
+    @participation (const) [1] -- [1..*] (const) SoccerMatch
+}

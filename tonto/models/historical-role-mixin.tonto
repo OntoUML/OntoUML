@@ -1,0 +1,13 @@
+/// A historical role mixin of disaster casualties. Covers events/historicalRoleMixin.
+ontology historical-role-mixin
+
+event NaturalDisaster
+historicalRoleMixin DisasterCasualty of functional-complexes {
+    @participation (const) [1..*] -- [1..*] (const) NaturalDisaster
+}
+kind Person
+kind Building
+kind Vehicle
+historicalRole HarmedPerson specializes Person, DisasterCasualty
+historicalRole HarmedBuilding specializes Building, DisasterCasualty
+historicalRole HarmedVehicle specializes Vehicle, DisasterCasualty

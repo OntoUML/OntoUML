@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 268 420" width="268" height="420">
+<style>
+/* Everything that is text, before anything specialises it. The label layer sits
+   above the boxes and outside every other group, so a rule that reached labels
+   through their edge stopped reaching them the day they were lifted out of it --
+   and an SVG with no font-family on a text element falls back to a 16px serif.
+   Stated once at the top, no layer can lose it again. */
+text {
+    font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+    font-stretch: normal;
+    font-size: 11px;
+    fill: #1f1c17;
+    font-variant-numeric: tabular-nums;
+}
+
+.tv-node rect { stroke: #4a453c; stroke-width: 1; }
+.tv-node text { fill: #1f1c17; }
+.tv-name { font-weight: 600; font-size: 13px; letter-spacing: 0.005em; }
+.tv-legend text { font-size: 13px; fill: #1f1c17; }
+.tv-stereotype { font-size: 11px; fill-opacity: 0.72; letter-spacing: 0.01em; }
+.tv-attribute { font-size: 12px; }
+.tv-edge path { fill: none; stroke: #4a453c; stroke-width: 1.2; }
+.tv-end { fill: #6e6658; }
+/* No letter-spacing on a label drawn with a halo: WebKit places letter-spaced
+   SVG text glyph by glyph and then draws no halo, so in Safari, and in an
+   exported SVG opened in Preview, the line ran through the label and its
+   letters came out uneven. Chromium and Firefox never showed it. */
+.tv-edge-stereotype { font-size: 9.5px; fill-opacity: 0.78; }
+.tv-marker { fill: #ffffff; stroke: #4a453c; stroke-width: 1.2; }
+.tv-arrow { fill: none; stroke: #4a453c; stroke-width: 1.2; }
+.tv-reading { fill: #1f1c17; stroke: none; }
+.tv-lock { fill: none; stroke: #6e6658; stroke-width: 1.1; stroke-linecap: round; }
+.tv-lock rect { fill: #f7f6f2; }
+.tv-group rect { fill: none; stroke: #6e6658; stroke-dasharray: 4 3; }
+.tv-group text { font-size: 11px; fill: #6e6658; }
+.tv-ontology rect { fill: none; stroke: #4a453c; stroke-width: 1.2; stroke-dasharray: none; }
+.tv-ontology text { font-weight: 600; font-size: 13px; fill: #1f1c17; }
+.tv-location { font-size: 12px; fill-opacity: 0.72; }
+.tv-selected rect { stroke: #1f5c5c; stroke-width: 2.5; }
+/* The second selector is for a leg of a shared tree, which carries its own id
+   and so is chosen as itself rather than through a group around it. */
+.tv-selected path, path.tv-selected { stroke: #1f5c5c; stroke-width: 2.2; }
+.tv-unresolved rect { stroke-dasharray: 5 3; }
+.tv-external rect { stroke-dasharray: 2 2; }
+</style>
+<rect x="-4" y="-4" width="268" height="420" fill="#f7f6f2"/>
+<g class="tv-edge" data-edge="rel:intrinsic-mode::Courage-&gt;intrinsic-mode::Person:characterization:"><path d="M 66 54 L 66 154"/></g><g class="tv-edge" data-edge="rel:intrinsic-mode::Fragility-&gt;intrinsic-mode::Glass:characterization:"><path d="M 194 54 L 194 154"/></g><g class="tv-edge" data-edge="rel:intrinsic-mode::MagneticAttractionDisposition-&gt;intrinsic-mode::Magnet:characterization:"><path d="M 117 258 L 117 358"/></g><g class="tv-node" data-node="intrinsic-mode::Person"><rect x="12" y="154" width="108" height="42" rx="3" fill="#FF99A3"/><text class="tv-stereotype" x="66" y="169" text-anchor="middle">«kind»</text><text class="tv-name" x="66" y="186" text-anchor="middle">Person</text></g><g class="tv-node" data-node="intrinsic-mode::Glass"><rect x="140" y="154" width="108" height="42" rx="3" fill="#FF99A3"/><text class="tv-stereotype" x="194" y="169" text-anchor="middle">«kind»</text><text class="tv-name" x="194" y="186" text-anchor="middle">Glass</text></g><g class="tv-node" data-node="intrinsic-mode::Magnet"><rect x="63" y="358" width="108" height="42" rx="3" fill="#FF99A3"/><text class="tv-stereotype" x="117" y="373" text-anchor="middle">«kind»</text><text class="tv-name" x="117" y="390" text-anchor="middle">Magnet</text></g><g class="tv-node" data-node="intrinsic-mode::Courage"><rect x="12" y="12" width="108" height="42" rx="3" fill="#70D7FF"/><text class="tv-stereotype" x="66" y="27" text-anchor="middle">«intrinsicMode»</text><text class="tv-name" x="66" y="44" text-anchor="middle">Courage</text></g><g class="tv-node" data-node="intrinsic-mode::Fragility"><rect x="140" y="12" width="108" height="42" rx="3" fill="#70D7FF"/><text class="tv-stereotype" x="194" y="27" text-anchor="middle">«intrinsicMode»</text><text class="tv-name" x="194" y="44" text-anchor="middle">Fragility</text></g><g class="tv-node" data-node="intrinsic-mode::MagneticAttractionDisposition"><rect x="12" y="216" width="210" height="42" rx="3" fill="#70D7FF"/><text class="tv-stereotype" x="117" y="231" text-anchor="middle">«intrinsicMode»</text><text class="tv-name" x="117" y="248" text-anchor="middle">MagneticAttractionDisposition</text></g><g class="tv-labels"><text class="tv-edge-stereotype" data-for="rel:intrinsic-mode::Courage-&gt;intrinsic-mode::Person:characterization:" x="61.5" y="112" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">«characterization»</text><polygon class="tv-reading" points="108.7,112.5 105.3,105.5 112.1,105.5"/><text class="tv-end" data-for="rel:intrinsic-mode::Courage-&gt;intrinsic-mode::Person:characterization:" x="83.3" y="71" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">1..*</text><g class="tv-lock" data-for="rel:intrinsic-mode::Courage-&gt;intrinsic-mode::Person:characterization:" transform="translate(42, 63)" aria-label="not const"><title>this end may change (not const)</title><path d="M 1.4 4.6 V 2.9 a 2.5 2.5 0 0 1 5 0"/><rect x="2.8" y="4.6" width="6.8" height="5.4" rx="1.3" stroke="#6e6658"/></g><text class="tv-edge-stereotype" data-for="rel:intrinsic-mode::Fragility-&gt;intrinsic-mode::Glass:characterization:" x="189.5" y="112" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">«characterization»</text><polygon class="tv-reading" points="236.7,112.5 233.3,105.5 240.1,105.5"/><text class="tv-end" data-for="rel:intrinsic-mode::Fragility-&gt;intrinsic-mode::Glass:characterization:" x="211.3" y="71" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">1..*</text><g class="tv-lock" data-for="rel:intrinsic-mode::Fragility-&gt;intrinsic-mode::Glass:characterization:" transform="translate(170, 63)" aria-label="not const"><title>this end may change (not const)</title><path d="M 1.4 4.6 V 2.9 a 2.5 2.5 0 0 1 5 0"/><rect x="2.8" y="4.6" width="6.8" height="5.4" rx="1.3" stroke="#6e6658"/></g><text class="tv-edge-stereotype" data-for="rel:intrinsic-mode::MagneticAttractionDisposition-&gt;intrinsic-mode::Magnet:characterization:" x="112.5" y="316" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">«characterization»</text><polygon class="tv-reading" points="159.7,316.5 156.3,309.5 163.1,309.5"/><text class="tv-end" data-for="rel:intrinsic-mode::MagneticAttractionDisposition-&gt;intrinsic-mode::Magnet:characterization:" x="134.3" y="275" text-anchor="middle" paint-order="stroke" stroke="#f7f6f2" stroke-width="3" stroke-linejoin="round">1..*</text><g class="tv-lock" data-for="rel:intrinsic-mode::MagneticAttractionDisposition-&gt;intrinsic-mode::Magnet:characterization:" transform="translate(93, 267)" aria-label="not const"><title>this end may change (not const)</title><path d="M 1.4 4.6 V 2.9 a 2.5 2.5 0 0 1 5 0"/><rect x="2.8" y="4.6" width="6.8" height="5.4" rx="1.3" stroke="#6e6658"/></g></g></svg>

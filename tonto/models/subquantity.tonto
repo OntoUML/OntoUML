@@ -1,0 +1,13 @@
+/// Portions of a different kind of matter. Covers endurants/subQuantity.
+ontology subquantity
+
+quantity WaterPortion
+quantity WinePortion {
+    @subQuantity [0..1] <>-- [1] (const) WaterPortion
+}
+quantity CementPortion
+quantity SandPortion
+quantity ConcreteBatch {
+    @subQuantity [0..1] <>-- [1] (const) CementPortion
+    @subQuantity [0..1] <>-- [1] (const) SandPortion
+}

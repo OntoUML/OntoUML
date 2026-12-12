@@ -1,0 +1,12 @@
+@startuml
+!include _style.puml
+
+class Property <<Metaclass>> #FFFFFF ##99795C
+abstract class "OntoUML Property" as OntoUMLProperty <<stereotype>> #FFFFFF ##99995C
+class end <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+class begin <<stereotype>> #C0C0C0/FFFFFF ##B2B2B2
+
+Property <|-- OntoUMLProperty
+OntoUMLProperty <|-- end
+OntoUMLProperty <|-- begin
+@enduml

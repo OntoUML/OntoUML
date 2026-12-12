@@ -1,0 +1,15 @@
+/// Extrinsic modes: love, and an employment commitment. Covers endurants/extrinsicMode.
+ontology extrinsic-mode
+
+kind Person
+kind Organization
+role Employee specializes Person
+role Employer specializes Organization
+extrinsicMode Love {
+    @characterization [0..*] -- inheresIn -- [1] (const) Person
+    @externalDependence [0..*] -- isDirectedTo -- [1] (const) Person
+}
+extrinsicMode EmploymentCommitment {
+    @characterization [0..*] -- inheresIn -- [1] (const) Employee
+    @externalDependence [0..*] -- isDirectedTo -- [1] (const) Employer
+}

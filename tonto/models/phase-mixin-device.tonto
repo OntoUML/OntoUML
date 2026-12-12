@@ -1,0 +1,7 @@
+/// A phase mixin partition of devices. Covers class__Endurants__phaseMixin.
+ontology phase-mixin-device
+
+category Device of functional-complexes
+phaseMixin FunctionalDevice of functional-complexes specializes Device
+phaseMixin BrokenDevice of functional-complexes specializes Device
+disjoint complete genset deviceByOperationalStatus where FunctionalDevice, BrokenDevice specializes Device

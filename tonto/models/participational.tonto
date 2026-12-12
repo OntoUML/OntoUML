@@ -1,0 +1,21 @@
+/// Participational parts of events. Covers events/participational.
+ontology participational
+
+kind Player
+kind Composer
+kind John
+event PlayerParticipation
+event SoccerMatch {
+    @participational (const) [1] <>-- [1..*] (const) PlayerParticipation
+}
+event ComposerParticipation
+event ActOfComposition {
+    @participational (const) [1] <>-- [1..*] (const) ComposerParticipation
+}
+event JohnsParticipation
+event Meeting {
+    @participational (const) [1] <>-- [1..*] (const) JohnsParticipation
+}
+@participation relation Player (const) [1] -- [1..*] (addOnly) PlayerParticipation
+@participation relation Composer (const) [1] -- [1..*] (addOnly) ComposerParticipation
+@participation relation John (const) [1] -- [1..*] (addOnly) JohnsParticipation

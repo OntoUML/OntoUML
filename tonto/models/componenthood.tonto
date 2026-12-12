@@ -1,0 +1,19 @@
+/// Functional parts. Covers endurants/componenthood.
+ontology componenthood
+
+kind Car {
+    @componenthood [1] <>-- [1] Engine
+}
+kind Engine
+kind CirculatorySystem {
+    @componenthood [1] <>-- [1] Heart
+}
+kind Heart
+kind Computer {
+    @componenthood [1] <>-- [1] Keyboard
+}
+kind Keyboard
+kind Organization {
+    @componenthood [1] <>-- [2..*] Department
+}
+kind Department

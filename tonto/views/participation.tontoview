@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "showExternalReferences": false,
+    "showDatatypes": true,
+    "showGensets": true
+  },
+  "nodes": {},
+  "edges": {},
+  "display": {
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showExactlyOne": true,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showColors": true,
+    "showLegend": false,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN"
+  }
+}

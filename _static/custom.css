@@ -1,0 +1,57 @@
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Fit figures to the text column. Sphinx emits <figure>, not only .figure. */
+.rst-content figure,
+.rst-content .figure {
+    margin: 1.4em 0 1.8em;
+}
+
+/* Example pairs sit next to each other and wrap when the column is narrow. */
+.rst-content .figure-pair {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.25rem 2rem;
+    margin: 1.2em 0 1.6em;
+}
+.rst-content .figure-pair > figure {
+    display: flex;
+    flex: 1 1 16rem;
+    flex-direction: column;
+    align-items: center;
+    min-width: min(100%, 16rem);
+    max-width: 100%;
+    margin: 0;
+    text-align: center;
+}
+.rst-content .figure-pair > figure img {
+    margin: 0 auto;
+}
+.rst-content .figure-pair > figure figcaption {
+    margin-top: auto;
+}
+.rst-content figure img,
+.rst-content .figure img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    background: #fff;
+}
+
+/* Use the space beside the menu, with a short gap after the contents. */
+.wy-nav-content {
+    max-width: 96rem;
+    margin: 0;
+    padding: 2.5rem 3rem 3.5rem 1.5rem;
+}
+
+/* Keep a clicked heading below the top edge of the window. */
+:target,
+section[id] {
+    scroll-margin-top: 1rem;
+}
+

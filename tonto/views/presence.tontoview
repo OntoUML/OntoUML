@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "content": {
+    "scope": "file",
+    "hidden": [
+      "presence::Person",
+      "presence::Borrower"
+    ],
+    "showExternalReferences": false,
+    "showDatatypes": true,
+    "showGensets": true
+  },
+  "display": {
+    "showAttributes": true,
+    "showCardinalities": true,
+    "showRelationNames": true,
+    "showRelationStereotypes": true,
+    "showColors": true,
+    "showLegend": false,
+    "showExactlyOne": true,
+    "showPackageGroups": false,
+    "qualifyNames": false
+  },
+  "layout": {
+    "direction": "DOWN"
+  },
+  "nodes": {},
+  "edges": {}
+}

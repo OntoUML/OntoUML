@@ -1,0 +1,17 @@
+/// Collective parts of collectives. Covers endurants/subCollection.
+ontology subcollection
+
+collective EnglishSpeakingSegment
+collective DutchSpeakingSegment
+collective GroupOfVisitors {
+    @subCollection [1] <>-- [1] EnglishSpeakingSegment
+    @subCollection [1] <>-- [1] DutchSpeakingSegment
+}
+collective NorthernPartOfTheBlackForest
+collective BlackForest {
+    @subCollection [1] <>-- [1] NorthernPartOfTheBlackForest
+}
+collective UnderageChildrenOfJohn
+collective ChildrenOfJohn {
+    @subCollection [1] <>-- [1] UnderageChildrenOfJohn
+}

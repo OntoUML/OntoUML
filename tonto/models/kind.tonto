@@ -1,0 +1,6 @@
+/// Classes categorized as kind. Covers class__Endurants__kind and endurants/kind.
+ontology kinds
+
+kind Car
+kind Organization
+kind Person

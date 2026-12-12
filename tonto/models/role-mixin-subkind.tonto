@@ -1,0 +1,16 @@
+/// Mediation owned by a relator subkind. Covers class__Endurants__roleMixin.
+ontology role-mixin-subkind
+
+kind Person
+role Party specializes Person
+relator Contract {
+    @mediation [1] -- [2] (const) Party
+}
+kind House
+kind Car
+roleMixin InsuredItem of functional-complexes
+role InsuredHouse specializes House, InsuredItem
+role InsuredCar specializes Car, InsuredItem
+subkind InsuranceContract specializes Contract {
+    @mediation [1..*] -- [1..*] (const) InsuredItem
+}

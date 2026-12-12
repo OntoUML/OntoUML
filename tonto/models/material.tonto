@@ -1,0 +1,13 @@
+/// A rental derived from a rental agreement. Covers endurants/material.
+ontology material
+
+kind Person
+role Lessor specializes Person
+role Tenant specializes Person
+category Property of functional-complexes
+relator RentalAgreement {
+    @mediation [1..*] -- [1] (const) Lessor
+    @mediation [1..*] -- [1] (const) Tenant
+    @mediation [0..*] -- [1] (const) Property
+}
+@material relation Lessor [0..*] -- rents -- [1..*] Property derivedFrom RentalAgreement
