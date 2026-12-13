@@ -175,7 +175,7 @@ Constraints
 
 Every class in an OntoUML model must be decorated with at least one stereotype defined in this profile.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context Class
    inv classesMustHaveExactlyOneStereotype:
@@ -203,7 +203,7 @@ Every class in an OntoUML model must be decorated with at least one stereotype d
 
 No OntoUML class can be restricted to a set of ontological natures not included in the set of natures restricted by one of its parents.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context Generalization
    inv restrictionCompatibleSpecialization:
@@ -223,7 +223,7 @@ No OntoUML class can be restricted to a set of ontological natures not included 
 
 Every class that does not include types among its instances (i.e., ``restrictedTo`` does not include the value ``OntologicalNature::TYPE``) must have ``order`` set to ``1`` and ``isPowertype`` set to ``false``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv nonTypeClassesHaveOrderOneAndPowertypeFalse:
@@ -245,7 +245,7 @@ Constraints
 
 Every class decorated with a sortal stereotype must be restricted to a single ontological nature.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context Sortal
    inv restrictedToSingleNature:
@@ -253,7 +253,7 @@ Every class decorated with a sortal stereotype must be restricted to a single on
 
 Every class decorated with a subordinate sortal stereotype must specialize a unique class decorated with an ultimate sortal stereotype.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context Sortal
    inv sortalMustSpecializeUltimateSortal:
@@ -278,7 +278,7 @@ Constraints
 
 Classes decorated with non-sortal stereotypes must be abstract.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context NonSortal
    inv nonSortalMustBeAbstract:
@@ -286,7 +286,7 @@ Classes decorated with non-sortal stereotypes must be abstract.
 
 Classes decorated with non-sortal stereotypes cannot specialize classes decorated with sortal stereotypes.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context NonSortal
    inv nonSortalCantSpecializeSortal:
@@ -296,7 +296,7 @@ Classes decorated with non-sortal stereotypes cannot specialize classes decorate
 
 Given a class N decorated with a non-sortal stereotype, there must be a class S decorated with a sortal stereotype that specializes N, or specializes a non-sortal supertype common to both N and S.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context NonSortal
    inv nonSortalMustHaveSortalSpecialization:
@@ -331,7 +331,7 @@ The following figure presents counterexamples that violate the constraint ``rigi
 
    Examples of violations of the rigid sortal constraint.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context RigidSortal 
    inv rigidSortalCantSpecializeAntiRigid:
@@ -351,7 +351,7 @@ Constraints
 
 A class decorated with an UltimateSortal stereotype must be restricted to a unique ontological nature.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context UltimateSortal
    inv ultimateSortalUniqueNatureRestriction:
@@ -359,7 +359,7 @@ A class decorated with an UltimateSortal stereotype must be restricted to a uniq
 
 A class decorated with an UltimateSortal stereotype cannot specialize another class decorated with a Sortal stereotype.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context UltimateSortal 
    inv ultimateSortalCantSpecializeAnotherSortal:
@@ -385,7 +385,7 @@ Constraints
 
 A class decorated as «kind» must have order 1.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context FirstOrderUltimateSortal
    inv isFirstOrder:
@@ -405,7 +405,7 @@ Constraints
 
 An anti-rigid sortal class cannot specialize a class whose extension can include events or abstract individuals.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context AntiRigidSortal
    inv antiRigidSortalCannotSpecializeAbstractOrEvent:
@@ -431,7 +431,7 @@ Constraints
 
 An anti-rigid non-sortal class cannot specialize a class whose extension can include events or abstract individuals.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context AntiRigidNonSortal
    inv antiRigidNonSortalCannotSpecializeAbstractOrEvent:
@@ -471,7 +471,7 @@ Constraints
 
 A class decorated as «kind» must have its ontological nature restricted to functional complex.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context kind
    inv kindRestrictedToFunctionalComplex:
@@ -516,7 +516,7 @@ Constraints
 
 A class decorated as «collective» must have its ontological nature restricted to ``OntologicalNature::COLLECTIVE``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context collective
    inv collectiveRestrictedTo:
@@ -554,7 +554,7 @@ Constraints
 
 A class decorated as «quantity» must have its ontological nature restricted to ``OntologicalNature::QUANTITY``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context quantity
    inv quantityRestrictedTo:
@@ -590,7 +590,7 @@ Constraints
 
 A class decorated as «relator» must have its ontological nature restricted to ``OntologicalNature::RELATOR``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context relator
    inv relatorRestrictedToRelator:
@@ -633,7 +633,7 @@ Constraints
 
 The ontological nature of an «intrinsicMode» class must be ``OntologicalNature::INTRINSIC_MODE``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context intrinsicMode
    inv intrinsicModeRestrictedTo:
@@ -676,7 +676,7 @@ Constraints
 
 The ontological nature of an «extrinsicMode» class must be ``OntologicalNature::EXTRINSIC_MODE``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context extrinsicMode
    inv extrinsicModeRestrictedTo:
@@ -719,7 +719,7 @@ Constraints
 
 The ontological nature of a «quality» class must be ``OntologicalNature::QUALITY``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context quality
    inv qualityRestrictedToQuality:
@@ -839,7 +839,7 @@ Constraints
 
 A «phase» class must be defined in a partition, i.e., a disjoint and complete generalization set containing at least two specializing classes decorated as «phase» and no specializing class decorated with another OntoUML class stereotype.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context phase
    inv phaseMustBeDefinedInPartition:
@@ -882,7 +882,7 @@ Constraints
 
 A class decorated with «category» cannot specialize a class decorated with an AntiRigidSortal or AntiRigidNonSortal stereotype.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context category
    inv categoryCantSpecializeAntiRigid:
@@ -982,7 +982,7 @@ Constraints
 
 A «mixin» class cannot specialize a class decorated with an AntiRigidSortal or AntiRigidNonSortal stereotype.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context mixin
    inv mixinCantSpecializeAntiRigid:
@@ -993,7 +993,7 @@ A «mixin» class cannot specialize a class decorated with an AntiRigidSortal or
 
 A «mixin» class must include ontological natures of endurant types (e.g., ``OntologicalNature::FUNCTIONAL_COMPLEX`` or ``OntologicalNature::RELATOR``).
 
-.. code-block:: text
+.. code-block:: ocl
 
    context mixin
    inv mixinHasToIncludeEndurantNatures:
@@ -1274,7 +1274,7 @@ Constraints
 
 The types of the ends of a «constitution» association must admit ontological natures within the same broad category of concrete individuals: substantials are constituted by substantials, aspects by aspects, and events by events.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context constitution
    inv constitutionEndsOfSameCategory:
@@ -1327,7 +1327,7 @@ The types of the ends of a «constitution» association must admit ontological n
 
 The types of the ends of a «constitution» association cannot inherit their identity principle from the same ultimate sortal, since constituent and constituted must be of different kinds.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context constitution
    inv constitutionEndsOfDifferentKinds:
@@ -1379,7 +1379,7 @@ Constraints
 
 A property decorated as «addOnly» must be multivalued or single-valued and optional ``[0..1]``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context addOnly
    inv addOnlyMultiplicity:
@@ -1389,7 +1389,7 @@ A property decorated as «addOnly» must be multivalued or single-valued and opt
 
 A property decorated as «addOnly» must not be read-only.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context addOnly
    inv addOnlyNotReadOnly:

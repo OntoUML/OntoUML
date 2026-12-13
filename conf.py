@@ -32,3 +32,9 @@ html_show_copyright = False
 html_title = "OntoUML specification"
 
 htmlhelp_basename = "OntoUMLSpecification"
+
+
+def setup(app):
+    from ocl import OclLexer
+
+    app.add_lexer("ocl", OclLexer)

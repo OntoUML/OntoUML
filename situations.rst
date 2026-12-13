@@ -43,7 +43,7 @@ The following invariants apply to classes stereotyped as «situation»:
 
 A class decorated as «situation» must have its ontological nature restricted to situation.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context situation
    inv situationRestrictedToSituation:

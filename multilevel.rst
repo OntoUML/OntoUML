@@ -39,7 +39,7 @@ Constraints
 
 An OntoUML class restricted solely to types must have an order greater than one (to represent an ordered type) or unbound (to represent an orderless type).
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv exclusiveTypeNatureImpliesHighOrderOrOrderless:
@@ -49,7 +49,7 @@ An OntoUML class restricted solely to types must have an order greater than one 
 
 An OntoUML class restricted solely to some combination of type and some other nature must have an unbound order value (to represent an orderless type).
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv mixedTypeNatureImpliesOrderless:
@@ -63,7 +63,7 @@ An OntoUML class restricted solely to some combination of type and some other na
 
 An OntoUML class restricted solely to some combination of type and some other nature cannot be a Cardelli powertype.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv mixedTypeNatureImpliesIsPowertypeFalse:
@@ -77,7 +77,7 @@ An OntoUML class restricted solely to some combination of type and some other na
 
 An OntoUML class can only specialize another of the same order or of an unbound order.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context Generalization
    inv orderCompatibleSpecialization:
@@ -95,7 +95,7 @@ An OntoUML class can only specialize another of the same order or of an unbound 
 
 An OntoUML class representing a first-order class must not include types among its restrictions.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv firstOrderRestrictions:
@@ -105,7 +105,7 @@ An OntoUML class representing a first-order class must not include types among i
 
 An OntoUML class representing an ordered class of second-order or higher must be restricted to types.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv secondOrderOrGreaterRestrictions:
@@ -115,7 +115,7 @@ An OntoUML class representing an ordered class of second-order or higher must be
 
 An OntoUML class representing a Cardelli powertype must have an order greater than first-order or be an orderless class.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context OntoUMLClass
    inv powertypeOrderConstraint:
@@ -147,7 +147,7 @@ Constraints
 
 A class decorated as «type» must have its ontological nature restricted to types and a specific order (i.e., orderless sortals are not admitted).
 
-.. code-block:: text
+.. code-block:: ocl
 
    context type 
    inv typeOrderedAndRestrictedToType:
@@ -188,7 +188,7 @@ Constraints
 
 An association stereotyped as «instantiation» must have the higher-order type end connected to an OntoUML class that has ``restrictedTo`` set to ``TYPE``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context instantiation
    inv instantiationHigherOrderEndRestrictedToType:
@@ -199,7 +199,7 @@ An association stereotyped as «instantiation» must have the higher-order type 
 
 An association stereotyped as «instantiation» must have the higher-order type end connected to an OntoUML class that has ``order`` greater than the order of the OntoUML class connected to the base type end by exactly one, or set to ``*``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context instantiation
    inv instantiationOrderConstraint:
@@ -220,7 +220,7 @@ An association stereotyped as «instantiation» must have the higher-order type 
 
 An association stereotyped as «instantiation» must have the base type end multiplicity set to ``0..*``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context instantiation
    inv instantiationBaseTypeEndMultiplicity:
@@ -231,7 +231,7 @@ An association stereotyped as «instantiation» must have the base type end mult
 
 An association stereotyped as «instantiation» with the higher-order type end connected to an OntoUML class that has ``isPowertype`` set to ``TRUE`` must have that end's multiplicity set to ``1..*``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context instantiation
    inv instantiationPowertypeEndMultiplicity:
@@ -305,7 +305,7 @@ Constraints
 
 The powertype of a generalization set must be an OntoUML class that has ``restrictedTo`` set to ``TYPE``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context GeneralizationSet
    inv generalizationSetPowertypeRestrictedToType:
@@ -318,7 +318,7 @@ The powertype of a generalization set must be an OntoUML class that has ``restri
 
 The powertype of a generalization set must be an OntoUML class that has ``isPowertype`` set to ``FALSE``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context GeneralizationSet
    inv generalizationSetPowertypeHasIsPowertypeFalse:
@@ -331,7 +331,7 @@ The powertype of a generalization set must be an OntoUML class that has ``isPowe
 
 The powertype of a generalization set must be connected to the general classifier of the set through an association stereotyped as «instantiation», with the general classifier at the base type end and the powertype at the higher-order type end.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context GeneralizationSet
    inv generalizationSetPowertypeConnectedByInstantiation:

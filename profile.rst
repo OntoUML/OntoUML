@@ -6,6 +6,8 @@ OntoUML is specified as a UML profile for conceptual models expressed with UML c
 
 The profile assigns ontological meaning to model elements; it does not change the underlying UML metaclasses. A stereotype refines how a UML element is interpreted and constrains its admissible use. Profile applications therefore retain their UML structure while making OntoUML commitments explicit. The constraints in this specification define the well-formedness conditions for the constructs described here.
 
+These constraints are written in the Object Constraint Language (OCL). OCL is the language UML defines for constraints that a class diagram cannot express by itself, and a UML profile uses it to state the conditions under which stereotyped elements are well formed. Each constraint in this specification is an OCL invariant. The ``context`` names the UML metaclass or OntoUML stereotype to which the invariant applies, and ``inv`` gives the invariant a name and a condition. Expressions such as ``oclIsKindOf`` and ``oclAsType`` test whether a model element bears a stereotype and treat it as an instance of that stereotype. An OntoUML model is well-formed when its elements satisfy the invariants given for the constructs it uses.
+
 Profile Packages
 ----------------
 

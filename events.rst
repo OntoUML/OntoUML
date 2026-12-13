@@ -52,7 +52,7 @@ Constraints
 
 A class decorated as «event» must have its ontological nature restricted to event.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context event
    inv eventRestrictedToEvent:
@@ -88,7 +88,7 @@ Constraints
 
 A class decorated as «historicalRole» must be connected, through a «participation» association, to a class whose extension may include events, with a minimum cardinality of one at the event end — reflecting that an instance of the historical role has mandatorily participated in an event of that type.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context historicalRole
    inv historicalRoleMustParticipateInEvent:
@@ -162,7 +162,7 @@ Constraints
 
 An association stereotyped as «historicalDependence» whose dependent end is connected to an OntoUML class that has ``restrictedTo`` set to ``EVENT`` must have its dependee end connected to an OntoUML class that has ``restrictedTo`` set to ``EVENT``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context historicalDependence
    inv historicalDependenceEventDependentRequiresEventDependee:
@@ -366,7 +366,7 @@ Constraints
 
 A property decorated as «begin» must be owned by a class that can only be instantiated by concrete individuals, i.e., a class whose ``restrictedTo`` is a non-empty set excluding ``TYPE`` and ``ABSTRACT``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context begin
    inv beginOwnedByConcreteIndividualClass:
@@ -379,7 +379,7 @@ A property decorated as «begin» must be owned by a class that can only be inst
 
 A property decorated as «begin» must be read-only.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context begin
    inv beginIsReadOnly:
@@ -387,7 +387,7 @@ A property decorated as «begin» must be read-only.
 
 A property decorated as «begin» must be typed by a datatype or by a class that can only be instantiated by abstract individuals, i.e., a class whose ``restrictedTo`` is ``ABSTRACT``. In either case, the type is expected to represent a temporal value space.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context begin
    inv beginTypedByDatatypeOrAbstractClass:
@@ -421,7 +421,7 @@ Constraints
 
 A property decorated as «end» must be owned by a class that can only be instantiated by concrete individuals, i.e., a class whose ``restrictedTo`` is a non-empty set excluding ``TYPE`` and ``ABSTRACT``.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context end
    inv endOwnedByConcreteIndividualClass:
@@ -434,7 +434,7 @@ A property decorated as «end» must be owned by a class that can only be instan
 
 A property decorated as «end» must be typed by a datatype or by a class that can only be instantiated by abstract individuals, i.e., a class whose ``restrictedTo`` is ``ABSTRACT``. In either case, the type is expected to represent a temporal value space.
 
-.. code-block:: text
+.. code-block:: ocl
 
    context end
    inv endTypedByDatatypeOrAbstractClass:
