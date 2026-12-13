@@ -75,6 +75,7 @@ The Tonto models for the diagrams in this specification are included with this t
 - `Textual Language for OntoUML <https://github.com/nemo-ufes/tonto>`_ (recommended)
 - `OntoUML profile for Eclipse Papyrus <https://jpalmeida.github.io/papyrus-ontouml-profile/>`_ (new!)
 - `OntoUML plugin for Visual Paradigm <https://github.com/OntoUML/ontouml-vp-plugin>`_ (outdated OntoUML profile)
+- `OntoUML, UFO, and gUFO on Reddit <https://www.reddit.com/r/OntoUML_UFO_gUFO/>`_
 
 **Unified Foundational Ontology (UFO)**
 
